@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Доступні вкладки (Tabs)</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="tabs">
+      <div role="tablist" aria-label="Мови програмування">
+        <button
+          role="tab"
+          id="tab-javascript"
+          aria-selected="true"
+          aria-controls="panel-javascript"
+          tabindex="0"
+        >
+          JavaScript
+        </button>
+        <button
+          role="tab"
+          id="tab-python"
+          aria-selected="false"
+          aria-controls="panel-python"
+          tabindex="-1"
+        >
+          Python
+        </button>
+        <button
+          role="tab"
+          id="tab-rust"
+          aria-selected="false"
+          aria-controls="panel-rust"
+          tabindex="-1"
+        >
+          Rust
+        </button>
+      </div>
+
+      <div
+        role="tabpanel"
+        id="panel-javascript"
+        aria-labelledby="tab-javascript"
+      >
+        <h3>JavaScript</h3>
+        <p>
+          Основна мова веб-розробки. Вона дозволяє створювати інтерактивні
+          інтерфейси, працювати з сервером через Node.js та розробляти мобільні
+          додатки.
+        </p>
+      </div>
+
+      <div
+        role="tabpanel"
+        id="panel-python"
+        aria-labelledby="tab-python"
+        hidden
+      >
+        <h3>Python</h3>
+        <p>
+          Популярна мова, відома своїм простим синтаксисом. Її найчастіше
+          використовують для аналізу даних, штучного інтелекту, автоматизації та
+          бекенд-розробки.
+        </p>
+      </div>
+
+      <div role="tabpanel" id="panel-rust" aria-labelledby="tab-rust" hidden>
+        <h3>Rust</h3>
+        <p>
+          Сучасна мова системного програмування, що фокусується на безпеці
+          пам'яті та високій продуктивності. Часто обирається як альтернатива
+          C++ для критично важливих систем.
+        </p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
